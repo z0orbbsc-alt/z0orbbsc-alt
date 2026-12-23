@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 24" width="840" height="24" role="img" aria-label="Naval Bearing Divider">
+  <defs>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9a96e" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#c9a96e" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#c9a96e" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#c9a96e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#c9a96e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="11.5" width="840" height="1" fill="url(#rule)"/>
+  <polygon points="420,5 426,12 420,19 414,12" fill="#0d131a" stroke="#c9a96e" stroke-width="1.2"/>
+  <circle cx="420" cy="12" r="2" fill="#c9a96e"/>
+  <line x1="392" y1="9" x2="392" y2="15" stroke="#c9a96e" stroke-width="1" opacity="0.6"/>
+  <line x1="448" y1="9" x2="448" y2="15" stroke="#c9a96e" stroke-width="1" opacity="0.6"/>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 108" width="840" height="108" role="img" aria-label="Naval Aviation Profile Header">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d131a"/>
+      <stop offset="55%" stop-color="#111923"/>
+      <stop offset="100%" stop-color="#0b1016"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9a96e" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#c9a96e" stop-opacity="0.85"/>
+      <stop offset="80%" stop-color="#c9a96e" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#c9a96e" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes sweep {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .dot { animation: pulse 2.4s ease-in-out infinite; }
+      .radar-arm {
+        transform-origin: 786px 54px;
+        animation: sweep 5.5s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Base plate -->
+  <rect x="0.5" y="0.5" width="839" height="107" rx="8" fill="url(#bg)" stroke="#263342" stroke-width="1"/>
+
+  <!-- Subtle compass/deck tick marks along top -->
+  <g stroke="#2a3a4c" stroke-width="1" opacity="0.8">
+    <line x1="24" y1="14" x2="816" y2="14"/>
+    <line x1="80" y1="10" x2="80" y2="18"/>
+    <line x1="160" y1="12" x2="160" y2="16"/>
+    <line x1="240" y1="10" x2="240" y2="18"/>
+    <line x1="320" y1="12" x2="320" y2="16"/>
+    <line x1="400" y1="10" x2="400" y2="18"/>
+    <line x1="480" y1="12" x2="480" y2="16"/>
+    <line x1="560" y1="10" x2="560" y2="18"/>
+    <line x1="640" y1="12" x2="640" y2="16"/>
+    <line x1="720" y1="10" x2="720" y2="18"/>
+  </g>
+
+  <!-- Corner brackets -->
+  <g stroke="#c9a96e" stroke-width="1.5" fill="none" opacity="0.75">
+    <path d="M 12 24 L 12 12 L 24 12"/>
+    <path d="M 816 12 L 828 12 L 828 24"/>
+    <path d="M 12 84 L 12 96 L 24 96"/>
+    <path d="M 816 96 L 828 96 L 828 84"/>
+  </g>
+
+  <!-- Status indicator & top-left tag -->
+  <circle cx="32" cy="34" r="3.5" fill="#4fd18b" class="dot"/>
+  <text x="44" y="38" fill="#8b9bb0" font-size="11" letter-spacing="1.8" class="mono">FLIGHT DECK // PROVING GROUNDS</text>
+
+  <!-- Main Title -->
+  <text x="28" y="69" fill="#e6edf3" font-size="25" font-weight="700" letter-spacing="1.2" class="sans">JASON <tspan fill="#c9a96e" font-weight="400">/</tspan> <tspan fill="#9fb3c8" font-weight="500" font-size="20" class="mono">z0orb</tspan></text>
+
+  <!-- Subtitle -->
+  <text x="28" y="90" fill="#7d8fa4" font-size="12" letter-spacing="0.5" class="mono">Software Engineering · Naval Aviation &amp; Pacific Theater History · Systems &amp; Games</text>
+
+  <!-- Mini Radar Scope on the right -->
+  <g>
+    <circle cx="786" cy="54" r="28" fill="#091017" stroke="#2c4154" stroke-width="1.2"/>
+    <circle cx="786" cy="54" r="19" fill="none" stroke="#1e3142" stroke-width="0.9"/>
+    <circle cx="786" cy="54" r="10" fill="none" stroke="#1e3142" stroke-width="0.9"/>
+    <line x1="758" y1="54" x2="814" y2="54" stroke="#1e3142" stroke-width="0.9"/>
+    <line x1="786" y1="26" x2="786" y2="82" stroke="#1e3142" stroke-width="0.9"/>
+    <g class="radar-arm">
+      <path d="M 786 54 L 786 27 A 27 27 0 0 1 809 40 Z" fill="#c9a96e" opacity="0.22"/>
+      <line x1="786" y1="54" x2="786" y2="27" stroke="#c9a96e" stroke-width="1.5"/>
+    </g>
+    <circle cx="798" cy="44" r="2" fill="#4fd18b" class="dot"/>
+    <circle cx="775" cy="63" r="1.5" fill="#c9a96e" opacity="0.8"/>
+    <circle cx="786" cy="54" r="2" fill="#c9a96e"/>
+  </g>
+
+  <!-- Right-side telemetry text -->
+  <text x="744" y="47" text-anchor="end" fill="#c9a96e" font-size="10.5" letter-spacing="1.2" class="mono">HDG 270° W</text>
+  <text x="744" y="63" text-anchor="end" fill="#7d8fa4" font-size="10" letter-spacing="1" class="mono">WIND 22 KT</text>
+  <text x="744" y="79" text-anchor="end" fill="#4fd18b" font-size="10" letter-spacing="1" class="mono">DECK CLEAR</text>
+
+  <!-- Bottom accent rule -->
+  <rect x="28" y="101" width="784" height="1.5" fill="url(#brass)"/>
+</svg>
